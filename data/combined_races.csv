@@ -3888,3 +3888,25 @@ Year,RoundNumber,EventName,Location,Abbreviation,DriverId,TeamId,QualifyingPosit
 2026,20,São Paulo Grand Prix,São Paulo,nan,rafael_camara,haas,13.0,,11.0,-2.0,20.0,0.0,Lapped,0
 2026,20,São Paulo Grand Prix,São Paulo,STR,stroll,aston_martin,19.0,,16.0,-3.0,,0.0,Retired,0
 2026,20,São Paulo Grand Prix,São Paulo,BOT,bottas,cadillac,20.0,,17.0,-3.0,,0.0,Did not start,0
+2026,21,Las Vegas Grand Prix,Las Vegas,VER,max_verstappen,red_bull,2.0,0.258,1.0,-1.0,1.0,25.0,Finished,1
+2026,21,Las Vegas Grand Prix,Las Vegas,NOR,norris,mclaren,4.0,0.351,3.0,-1.0,2.0,18.0,Finished,1
+2026,21,Las Vegas Grand Prix,Las Vegas,PIA,piastri,mclaren,7.0,0.87,17.0,10.0,3.0,15.0,Finished,1
+2026,21,Las Vegas Grand Prix,Las Vegas,ANT,antonelli,mercedes,1.0,0.0,6.0,5.0,4.0,12.0,Finished,0
+2026,21,Las Vegas Grand Prix,Las Vegas,GAS,gasly,alpine,9.0,0.666,8.0,-1.0,5.0,10.0,Finished,0
+2026,21,Las Vegas Grand Prix,Las Vegas,COL,colapinto,alpine,10.0,1.089,9.0,-1.0,6.0,8.0,Finished,0
+2026,21,Las Vegas Grand Prix,Las Vegas,HAM,hamilton,ferrari,12.0,1.36,11.0,-1.0,7.0,6.0,Finished,0
+2026,21,Las Vegas Grand Prix,Las Vegas,SAI,sainz,williams,14.0,1.695,20.0,6.0,8.0,4.0,Finished,0
+2026,21,Las Vegas Grand Prix,Las Vegas,RUS,russell,mercedes,3.0,0.331,2.0,-1.0,9.0,2.0,Finished,0
+2026,21,Las Vegas Grand Prix,Las Vegas,LEC,leclerc,ferrari,11.0,1.147,10.0,-1.0,10.0,1.0,Finished,0
+2026,21,Las Vegas Grand Prix,Las Vegas,HUL,hulkenberg,audi,13.0,1.567,12.0,-1.0,11.0,0.0,Finished,0
+2026,21,Las Vegas Grand Prix,Las Vegas,BOR,bortoleto,audi,15.0,2.1,13.0,-2.0,12.0,0.0,Finished,0
+2026,21,Las Vegas Grand Prix,Las Vegas,BEA,bearman,haas,22.0,14.112,22.0,0.0,13.0,0.0,Finished,0
+2026,21,Las Vegas Grand Prix,Las Vegas,LAW,lawson,rb,8.0,1.155,7.0,-1.0,14.0,0.0,Finished,0
+2026,21,Las Vegas Grand Prix,Las Vegas,HAD,hadjar,red_bull,5.0,0.699,4.0,-1.0,15.0,0.0,Finished,0
+2026,21,Las Vegas Grand Prix,Las Vegas,CAM,rafael_camara,haas,17.0,2.327,15.0,-2.0,16.0,0.0,Finished,0
+2026,21,Las Vegas Grand Prix,Las Vegas,STR,stroll,aston_martin,20.0,3.657,21.0,1.0,17.0,0.0,Finished,0
+2026,21,Las Vegas Grand Prix,Las Vegas,BOT,bottas,cadillac,21.0,3.708,19.0,-2.0,18.0,0.0,Finished,0
+2026,21,Las Vegas Grand Prix,Las Vegas,ALO,alonso,aston_martin,19.0,3.507,18.0,-1.0,19.0,0.0,Retired,0
+2026,21,Las Vegas Grand Prix,Las Vegas,LIN,arvid_lindblad,rb,6.0,0.775,5.0,-1.0,,0.0,Retired,0
+2026,21,Las Vegas Grand Prix,Las Vegas,PER,perez,cadillac,18.0,3.49,16.0,-2.0,,0.0,Retired,0
+2026,21,Las Vegas Grand Prix,Las Vegas,ALB,albon,williams,16.0,1.963,14.0,-2.0,,0.0,Did not start,0
