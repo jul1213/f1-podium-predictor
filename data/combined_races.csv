@@ -3910,3 +3910,25 @@ Year,RoundNumber,EventName,Location,Abbreviation,DriverId,TeamId,QualifyingPosit
 2026,21,Las Vegas Grand Prix,Las Vegas,LIN,arvid_lindblad,rb,6.0,0.775,5.0,-1.0,,0.0,Retired,0
 2026,21,Las Vegas Grand Prix,Las Vegas,PER,perez,cadillac,18.0,3.49,16.0,-2.0,,0.0,Retired,0
 2026,21,Las Vegas Grand Prix,Las Vegas,ALB,albon,williams,16.0,1.963,14.0,-2.0,,0.0,Did not start,0
+2026,22,Qatar Grand Prix,Lusail,ANT,antonelli,mercedes,2.0,,2.0,0.0,1.0,25.0,Finished,1
+2026,22,Qatar Grand Prix,Lusail,RUS,russell,mercedes,1.0,,1.0,0.0,2.0,18.0,Finished,1
+2026,22,Qatar Grand Prix,Lusail,PIA,piastri,mclaren,4.0,,4.0,0.0,3.0,15.0,Finished,1
+2026,22,Qatar Grand Prix,Lusail,VER,max_verstappen,red_bull,6.0,,6.0,0.0,4.0,12.0,Finished,0
+2026,22,Qatar Grand Prix,Lusail,NOR,norris,mclaren,3.0,,3.0,0.0,5.0,10.0,Finished,0
+2026,22,Qatar Grand Prix,Lusail,HAM,hamilton,ferrari,9.0,,9.0,0.0,6.0,8.0,Finished,0
+2026,22,Qatar Grand Prix,Lusail,LEC,leclerc,ferrari,7.0,,7.0,0.0,7.0,6.0,Finished,0
+2026,22,Qatar Grand Prix,Lusail,HAD,hadjar,red_bull,5.0,,5.0,0.0,8.0,4.0,Finished,0
+2026,22,Qatar Grand Prix,Lusail,LAW,lawson,rb,10.0,,10.0,0.0,9.0,2.0,Lapped,0
+2026,22,Qatar Grand Prix,Lusail,BOR,bortoleto,audi,13.0,,13.0,0.0,10.0,1.0,Lapped,0
+2026,22,Qatar Grand Prix,Lusail,BEA,bearman,haas,11.0,,11.0,0.0,11.0,0.0,Lapped,0
+2026,22,Qatar Grand Prix,Lusail,HUL,hulkenberg,audi,16.0,,15.0,-1.0,12.0,0.0,Lapped,0
+2026,22,Qatar Grand Prix,Lusail,COL,colapinto,alpine,14.0,,14.0,0.0,13.0,0.0,Lapped,0
+2026,22,Qatar Grand Prix,Lusail,GAS,gasly,alpine,12.0,,12.0,0.0,14.0,0.0,Lapped,0
+2026,22,Qatar Grand Prix,Lusail,SAI,sainz,williams,17.0,,16.0,-1.0,15.0,0.0,Lapped,0
+2026,22,Qatar Grand Prix,Lusail,CAM,rafael_camara,haas,15.0,,18.0,3.0,16.0,0.0,Lapped,0
+2026,22,Qatar Grand Prix,Lusail,ALB,albon,williams,18.0,,17.0,-1.0,17.0,0.0,Lapped,0
+2026,22,Qatar Grand Prix,Lusail,PER,perez,cadillac,22.0,,22.0,0.0,18.0,0.0,Lapped,0
+2026,22,Qatar Grand Prix,Lusail,BOT,bottas,cadillac,21.0,,21.0,0.0,19.0,0.0,Lapped,0
+2026,22,Qatar Grand Prix,Lusail,ALO,alonso,aston_martin,19.0,,19.0,0.0,,0.0,Retired,0
+2026,22,Qatar Grand Prix,Lusail,STR,stroll,aston_martin,20.0,,20.0,0.0,,0.0,Retired,0
+2026,22,Qatar Grand Prix,Lusail,LIN,arvid_lindblad,rb,8.0,,8.0,0.0,,0.0,Retired,0
