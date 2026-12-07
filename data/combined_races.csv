@@ -3932,3 +3932,25 @@ Year,RoundNumber,EventName,Location,Abbreviation,DriverId,TeamId,QualifyingPosit
 2026,22,Qatar Grand Prix,Lusail,ALO,alonso,aston_martin,19.0,,19.0,0.0,,0.0,Retired,0
 2026,22,Qatar Grand Prix,Lusail,STR,stroll,aston_martin,20.0,,20.0,0.0,,0.0,Retired,0
 2026,22,Qatar Grand Prix,Lusail,LIN,arvid_lindblad,rb,8.0,,8.0,0.0,,0.0,Retired,0
+2026,23,Abu Dhabi Grand Prix,Yas Marina,VER,max_verstappen,red_bull,4.0,0.208,4.0,0.0,1.0,25.0,Finished,1
+2026,23,Abu Dhabi Grand Prix,Yas Marina,PIA,piastri,mclaren,5.0,0.266,5.0,0.0,2.0,18.0,Finished,1
+2026,23,Abu Dhabi Grand Prix,Yas Marina,ANT,antonelli,mercedes,2.0,0.117,2.0,0.0,3.0,15.0,Finished,1
+2026,23,Abu Dhabi Grand Prix,Yas Marina,RUS,russell,mercedes,3.0,0.204,3.0,0.0,4.0,12.0,Finished,0
+2026,23,Abu Dhabi Grand Prix,Yas Marina,NOR,norris,mclaren,7.0,0.353,7.0,0.0,5.0,10.0,Finished,0
+2026,23,Abu Dhabi Grand Prix,Yas Marina,HAM,hamilton,ferrari,6.0,0.269,6.0,0.0,6.0,8.0,Finished,0
+2026,23,Abu Dhabi Grand Prix,Yas Marina,LEC,leclerc,ferrari,8.0,0.434,8.0,0.0,7.0,6.0,Finished,0
+2026,23,Abu Dhabi Grand Prix,Yas Marina,HAD,hadjar,red_bull,1.0,0.0,1.0,0.0,8.0,4.0,Finished,0
+2026,23,Abu Dhabi Grand Prix,Yas Marina,GAS,gasly,alpine,11.0,1.213,11.0,0.0,9.0,2.0,Finished,0
+2026,23,Abu Dhabi Grand Prix,Yas Marina,BEA,bearman,haas,14.0,1.592,14.0,0.0,10.0,1.0,Finished,0
+2026,23,Abu Dhabi Grand Prix,Yas Marina,COL,colapinto,alpine,13.0,1.3639999999999999,13.0,0.0,11.0,0.0,Finished,0
+2026,23,Abu Dhabi Grand Prix,Yas Marina,HUL,hulkenberg,audi,12.0,1.254,12.0,0.0,12.0,0.0,Finished,0
+2026,23,Abu Dhabi Grand Prix,Yas Marina,LAW,lawson,rb,10.0,1.097,10.0,0.0,13.0,0.0,Finished,0
+2026,23,Abu Dhabi Grand Prix,Yas Marina,SAI,sainz,williams,15.0,1.845,15.0,0.0,14.0,0.0,Lapped,0
+2026,23,Abu Dhabi Grand Prix,Yas Marina,CAM,rafael_camara,haas,18.0,2.502,18.0,0.0,15.0,0.0,Lapped,0
+2026,23,Abu Dhabi Grand Prix,Yas Marina,ALO,alonso,aston_martin,19.0,2.557,19.0,0.0,16.0,0.0,Lapped,0
+2026,23,Abu Dhabi Grand Prix,Yas Marina,ALB,albon,williams,17.0,2.146,17.0,0.0,17.0,0.0,Lapped,0
+2026,23,Abu Dhabi Grand Prix,Yas Marina,STR,stroll,aston_martin,20.0,2.854,20.0,0.0,18.0,0.0,Lapped,0
+2026,23,Abu Dhabi Grand Prix,Yas Marina,PER,perez,cadillac,22.0,3.038,22.0,0.0,19.0,0.0,Lapped,0
+2026,23,Abu Dhabi Grand Prix,Yas Marina,BOR,bortoleto,audi,16.0,1.52,16.0,0.0,,0.0,Retired,0
+2026,23,Abu Dhabi Grand Prix,Yas Marina,BOT,bottas,cadillac,21.0,2.895,21.0,0.0,,0.0,Retired,0
+2026,23,Abu Dhabi Grand Prix,Yas Marina,LIN,arvid_lindblad,rb,9.0,0.757,9.0,0.0,,0.0,Retired,0
